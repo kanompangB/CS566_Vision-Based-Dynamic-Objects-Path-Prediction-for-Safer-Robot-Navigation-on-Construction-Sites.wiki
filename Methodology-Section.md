@@ -20,15 +20,10 @@ We developed a custom Python pipeline to convert raw video into trajectory seque
 2.  **Centroid Calculation:** Computes the center $(u, v)$ of each bounding box.
 3.  **Sequence Generation:** Aggregates coordinates into continuous time-series tracks.
 
-### Algorithm Logic
-*(You can use a code block or a screenshot of the table we made)*
+### Processing Logic
+The figure below summarizes the algorithmic flow used to generate the dataset from the raw video inputs:
 
-> **Input:** Raw Video Set  
-> **Output:** Dataset of Trajectories  
->
-> 1. For each video:
->    * Detect Objects → Update Tracks → Store Centroids
-> 2. Filter out short/fragmented tracks.
+![Algorithm Logic](https://raw.githubusercontent.com/kanompangB/CS566_Vision-Based-Dynamic-Objects-Path-Prediction-for-Safer-Robot-Navigation-on-Construction-Sites/main/images/Algorithm.png)
 
 ### Dataset Formulation
 To train the model, we split the data into sliding windows:
